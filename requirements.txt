@@ -1,0 +1,5 @@
+# PyFlow core uses only the Python standard library — no installs needed.
+# These are optional, for the parts of the brief that use them:
+pandas>=2.0        # Part D: Pandas deep dive (optimised loads, rolling windows)
+pytest>=7.0        # Part F: running the unit test suite
+# pyarrow>=14.0    # uncomment if you add the Parquet extractor from Part C

@@ -1,0 +1,25 @@
+# Example PyFlow pipeline config (YAML). The framework itself is config-driven
+# in spirit; run_demo.py wires the same steps in Python. Kept here so you can see
+# how a real deployment would declare a pipeline without touching code.
+name: sales_demo
+source:
+  type: csv
+  path: data/sales.csv
+transforms:
+  - cast:
+      order_id: int
+      price: float
+      qty: int
+  - drop_nulls: [price]
+  - deduplicate: [order_id]
+  - derive:
+      revenue: price * qty
+validate:
+  revenue:
+    required: true
+    type: float
+    min: 0
+load:
+  type: sqlite
+  path: warehouse.db
+  table: sales
