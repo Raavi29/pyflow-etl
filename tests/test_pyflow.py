@@ -1,4 +1,4 @@
-"""Unit tests for PyFlow. Run:  pytest data-engineering/pyflow/tests -q"""
+"""Unit tests for PyFlow. Run:  pytest tests -q"""
 import os
 import sqlite3
 import sys

@@ -1,7 +1,7 @@
 """End-to-end PyFlow demo (no external data needed).
 
 Generates a small 'sales' CSV with some messy rows, runs a full pipeline, and
-prints the run report. Run:  python data-engineering/pyflow/run_demo.py
+prints the run report. Run:  python run_demo.py
 """
 import os
 import sys
