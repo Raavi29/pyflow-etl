@@ -1,0 +1,1 @@
+# Winnow is standard library only — nothing to install to run it.
